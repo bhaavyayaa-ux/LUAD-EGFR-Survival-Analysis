@@ -46,3 +46,10 @@ The association between EGFR mRNA expression and overall survival was evaluated 
 4. **Model diagnostics:** Schoenfeld and Martingale residuals were examined to explore model assumptions and functional form.
 
 Statistical analyses were performed in Python using Pandas, NumPy, Matplotlib, and Statsmodels.
+
+## Key Findings
+
+- A total of 501 patients were included in the final analysis.
+- Kaplan–Meier analysis showed no statistically significant difference in overall survival between the high- and low-EGFR expression groups (log-rank p = 0.6975).
+- Cox regression showed a hazard ratio of 1.0878 (95% CI: 0.9861–1.2000; p = 0.0929).
+- The association between EGFR mRNA expression and overall survival was not statistically significant at the 0.05 level.
