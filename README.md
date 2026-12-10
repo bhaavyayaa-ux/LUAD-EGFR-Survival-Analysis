@@ -15,3 +15,23 @@ The project also includes exploratory model diagnostics to assess the Cox regres
 ## Study Objective
 
 To evaluate the relationship between EGFR mRNA expression and overall survival in patients with LUAD using statistical survival analysis.
+
+## Dataset and Data Source
+
+The data used in this project were obtained from cBioPortal, using the following study:
+
+- **Study:** Lung Adenocarcinoma (TCGA, PanCancer Atlas)
+- **Cohort:** TCGA Lung Adenocarcinoma (LUAD)
+- **Study ID:** `luad_tcga_pan_can_atlas_2018`
+- **Gene analysed:** EGFR
+- **Expression data:** mRNA Expression, RSEM (Batch normalized from Illumina HiSeq_RNASeqV2)
+
+### Data Processing
+
+Clinical and EGFR expression data were matched using sample IDs.
+
+- Initial matched samples: 566
+- Complete cases included in the final analysis: 501
+- Samples excluded due to missing values: 65
+
+EGFR expression values were log2-transformed before survival analysis. Patients were divided into high- and low-expression groups using the median expression value for Kaplan–Meier analysis.
