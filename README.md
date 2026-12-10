@@ -58,6 +58,7 @@ Statistical analyses were performed in Python using Pandas, NumPy, Matplotlib, a
 
 - [Jupyter Notebook](notebooks/EGFR_LUAD_SURVIVAL_ANALYSIS.ipynb) – Complete analysis, including data preprocessing, survival analysis, Cox regression, and diagnostics.
 - [Figures](figures/) – Visualisations generated during the analysis.
+-  [Dataset Documentation](data/README.md) – Data source, dataset description, and preprocessing details.
 
 
 ## Key Findings
