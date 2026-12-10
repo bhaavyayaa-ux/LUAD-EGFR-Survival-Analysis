@@ -53,3 +53,8 @@ Statistical analyses were performed in Python using Pandas, NumPy, Matplotlib, a
 - Kaplan–Meier analysis showed no statistically significant difference in overall survival between the high- and low-EGFR expression groups (log-rank p = 0.6975).
 - Cox regression showed a hazard ratio of 1.0878 (95% CI: 0.9861–1.2000; p = 0.0929).
 - The association between EGFR mRNA expression and overall survival was not statistically significant at the 0.05 level.
+
+## Repository Contents
+
+- [Jupyter Notebook](notebooks/EGFR_LUAD_SURVIVAL_ANALYSIS.ipynb) – Complete analysis, including data preprocessing, survival analysis, Cox regression, and diagnostics.
+- [Figures](figures/) – Visualisations generated during the analysis.
