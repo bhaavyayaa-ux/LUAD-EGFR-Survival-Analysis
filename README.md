@@ -77,13 +77,6 @@ Statistical analyses were performed in Python using Pandas, NumPy, Matplotlib, a
 
 ![LOWESS Martingale Residuals](figures/COX_03_LOWESS_Martingale_Residuals.png.png)
 
-## Key Findings
-
-- A total of 501 patients were included in the final analysis.
-- Kaplan–Meier analysis showed no statistically significant difference in overall survival between the high- and low-EGFR expression groups (log-rank p = 0.6975).
-- Cox proportional hazards regression showed an estimated hazard ratio of 1.0878 (95% CI: 0.9861–1.2000; p = 0.0929).
-- The association between EGFR mRNA expression and overall survival was not statistically significant in this cohort.
-
 ## Conclusion
 
 The analysis did not find statistically significant evidence of an association between EGFR mRNA expression and overall survival in patients with lung adenocarcinoma. Further investigation using adjusted models and independent patient cohorts may help clarify this relationship.
