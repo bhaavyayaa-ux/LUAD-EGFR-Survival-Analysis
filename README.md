@@ -60,6 +60,22 @@ Statistical analyses were performed in Python using Pandas, NumPy, Matplotlib, a
 - [Figures](figures/) – Visualisations generated during the analysis.
 -  [Dataset Documentation](data/README.md) – Data source, dataset description, and preprocessing details.
 
+  
+## Figures and Visualisations
+### EGFR Expression
+![EGFR Expression Distribution](figures/12_EGFR_Expression_Distribution.png)
+
+![Log2-transformed EGFR Expression](figures/14_Log2_EGFR_Distribution..png)
+
+### Survival Analysis
+![Kaplan-Meier Survival Curves](figures/KM_07_Final_Extended_Survival_Curves.png.png)
+
+### Cox Model Diagnostics
+![Schoenfeld Residuals](figures/COX_01_Schoenfeld_Residual_Plot.png)
+
+![Martingale Residuals](figures/COX_02_Martingale_Residual_Plot.png)
+
+![LOWESS Martingale Residuals](figures/COX_03_LOWESS_Martingale_Residuals.png.png)
 
 ## Key Findings
 
