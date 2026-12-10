@@ -35,3 +35,14 @@ Clinical and EGFR expression data were matched using sample IDs.
 - Samples excluded due to missing values: 65
 
 EGFR expression values were log2-transformed before survival analysis. Patients were divided into high- and low-expression groups using the median expression value for Kaplan–Meier analysis.
+
+## Methods and Statistical Analysis
+
+The association between EGFR mRNA expression and overall survival was evaluated using:
+
+1. **Kaplan–Meier survival analysis:** Used to estimate survival probabilities in the high- and low-EGFR expression groups.
+2. **Log-rank test:** Used to compare survival distributions between the two groups.
+3. **Cox proportional hazards regression:** Used to assess EGFR expression as a continuous predictor of overall survival.
+4. **Model diagnostics:** Schoenfeld and Martingale residuals were examined to explore model assumptions and functional form.
+
+Statistical analyses were performed in Python using Pandas, NumPy, Matplotlib, and Statsmodels.
